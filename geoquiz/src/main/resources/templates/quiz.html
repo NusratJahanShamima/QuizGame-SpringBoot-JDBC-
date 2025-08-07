@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>ভূগোল কুইজ</title></head>
+<body>
+<h2>ভূগোল কুইজ</h2>
+<form th:action="@{/submitQuiz}" method="post">
+  <p>1. বাংলাদেশের রাজধানী কোনটি?</p>
+  <input type="radio" name="q1" value="a"> চট্টগ্রাম<br>
+  <input type="radio" name="q1" value="b"> ঢাকা<br>
+  <input type="radio" name="q1" value="c"> খুলনা<br>
+  <input type="radio" name="q1" value="d"> বরিশাল<br><br>
+
+  <p>2. বিশ্বের সবচেয়ে বড় মহাসাগর কোনটি?</p>
+  <input type="radio" name="q2" value="a"> প্রশান্ত মহাসাগর<br>
+  <input type="radio" name="q2" value="b"> আটলান্টিক মহাসাগর<br>
+  <input type="radio" name="q2" value="c"> ভারত মহাসাগর<br>
+  <input type="radio" name="q2" value="d"> আর্কটিক মহাসাগর<br><br>
+
+  <button type="submit">জমা দিন</button>
+</form>
+</body>
+</html>
